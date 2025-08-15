@@ -1,0 +1,10 @@
+// config.js - put your API endpoints or keys here
+window.CONFIG = {
+  // FX provider: default is exchangerate.host
+  // Example: 'https://api.exchangerate.host/latest?base=USD&symbols=ZAR'
+  fxProviderUrl: 'https://api.exchangerate.host/latest?base=USD&symbols=ZAR',
+
+  // News setup: for production use a server-side proxy which calls NewsAPI / other provider
+  newsEnabled: false,
+  newsEndpoint: '', // e.g. 'https://your-proxy.example.com/news'
+};\n
